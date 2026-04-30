@@ -1,0 +1,21 @@
+body{
+    background-color: mediumaquamarine;
+}
+.wrapper {
+    display: flex;
+    place-content: center;
+}
+.point {
+    font-size: 25px;
+    font-weight: 600;
+}
+.pointpersec {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.clickerbutton{
+    border: 0;
+    background-color: transparent;
+    padding: 0;
+}
